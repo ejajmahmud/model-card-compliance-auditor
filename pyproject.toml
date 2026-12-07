@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "model-card-compliance-auditor"
+version = "0.1.0"
+description = "Audits structured JSON and Markdown AI model and system cards against EU AI Act and NIST AI RMF metadata requirements, computing weighted readiness scores and gap lists"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+model-card-compliance-auditor = "model_card_compliance_auditor.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["model_card_compliance_auditor*"]
